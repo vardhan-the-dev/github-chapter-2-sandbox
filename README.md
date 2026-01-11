@@ -1,1 +1,1 @@
-the is the main branch.. so keep your code in this branch
+the is the sub branch.. so keep your code in this branch
